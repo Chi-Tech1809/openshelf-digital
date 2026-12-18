@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Log in to your OpenShelf demo library account.">
+  <title>Log In — OpenShelf</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body data-page="">
+  <header class="site-header" data-site-header></header>
+  <main class="auth-section">
+    <section class="auth-card"><span class="eyebrow">Welcome back</span>
+      <h1>Log in to OpenShelf.</h1>
+      <p>Return to your saved books and continue exploring.</p>
+      <form class="auth-form" id="login-form" novalidate><label for="login-email">Email address</label><input
+          class="field" id="login-email" name="email" type="email" placeholder="you@example.com" autocomplete="email"
+          required><label for="login-password">Password</label><input class="field" id="login-password" name="password"
+          type="password" placeholder="Your password" autocomplete="current-password" required>
+        <p id="form-message" class="form-message" role="status"></p><button class="button button-primary"
+          type="submit">Log in →</button>
+      </form>
+      <p class="auth-switch">New to OpenShelf? <a href="signup.html">Create an account</a></p>
+      <div class="auth-legal">This is a front-end demo login that works only in the browser where you created the
+        account. It is not connected to a secure online database.</div>
+    </section>
+  </main>
+  <footer class="site-footer" data-site-footer></footer>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+
+</html>

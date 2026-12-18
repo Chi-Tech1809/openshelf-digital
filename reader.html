@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read a sample from an OpenShelf book.">
+  <title>Reader — OpenShelf</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body data-page="books">
+  <header class="site-header" data-site-header></header>
+  <main>
+    <section class="reader-section">
+      <div class="container">
+        <div class="reader-toolbar">
+          <div><strong>Reading room</strong>
+            <div class="small-note">A calm space for your sample preview</div>
+          </div>
+          <div class="reader-tools"><button type="button" data-font-size="small" class="selected">A−</button><button
+              type="button" data-font-size="large">A+</button><button type="button" id="reader-theme">Dark page</button>
+          </div>
+        </div>
+        <div id="reader-content">
+          <p>Loading reader…</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" data-site-footer></footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/reader.js"></script>
+</body>
+
+</html>
